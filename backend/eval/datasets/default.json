@@ -1,0 +1,56 @@
+{
+  "name": "default",
+  "description": "Default evaluation dataset for RAG system testing",
+  "questions": [
+    {
+      "question": "What is Retrieval Augmented Generation?",
+      "expected_answer": "RAG is a technique that combines information retrieval with text generation to produce more accurate and grounded responses.",
+      "expected_contexts": ["retrieval augmented generation", "RAG combines"]
+    },
+    {
+      "question": "How does vector similarity search work?",
+      "expected_answer": "Vector similarity search works by converting text into numerical vectors and finding the closest vectors using distance metrics like cosine similarity.",
+      "expected_contexts": ["vector", "cosine similarity", "embedding"]
+    },
+    {
+      "question": "What are the benefits of using a reranker?",
+      "expected_answer": "A reranker improves retrieval quality by scoring question-document pairs together, catching nuances that embedding-only search misses.",
+      "expected_contexts": ["cross-encoder", "rerank", "relevance"]
+    },
+    {
+      "question": "Explain the circuit breaker pattern",
+      "expected_answer": "The circuit breaker pattern prevents cascading failures by temporarily stopping requests to a failing service after a threshold of consecutive failures.",
+      "expected_contexts": ["circuit breaker", "failures", "threshold"]
+    },
+    {
+      "question": "What is prompt engineering?",
+      "expected_answer": "Prompt engineering is the practice of designing and optimizing input prompts to get better outputs from language models.",
+      "expected_contexts": ["prompt", "language model", "optimization"]
+    },
+    {
+      "question": "How does semantic caching reduce costs?",
+      "expected_answer": "Semantic caching stores answers to previously asked questions and returns cached results for similar questions, avoiding redundant LLM calls.",
+      "expected_contexts": ["cache", "similar questions", "embedding"]
+    },
+    {
+      "question": "What are guardrails in LLM applications?",
+      "expected_answer": "Guardrails are safety mechanisms that validate inputs and outputs of LLM systems to prevent harmful content, prompt injection, and data leakage.",
+      "expected_contexts": ["safety", "validation", "injection"]
+    },
+    {
+      "question": "Explain chunking strategies for documents",
+      "expected_answer": "Chunking splits documents into smaller pieces for embedding. Common strategies include fixed-size recursive splitting and semantic splitting based on topic changes.",
+      "expected_contexts": ["chunk", "split", "recursive", "semantic"]
+    },
+    {
+      "question": "What is the purpose of A/B testing prompts?",
+      "expected_answer": "A/B testing prompts allows comparing different prompt versions by routing traffic between them and measuring which produces better answers.",
+      "expected_contexts": ["A/B", "testing", "prompt version", "traffic"]
+    },
+    {
+      "question": "How do embeddings represent text?",
+      "expected_answer": "Embeddings convert text into dense numerical vectors in a high-dimensional space where semantically similar texts are positioned close together.",
+      "expected_contexts": ["embedding", "vector", "semantic similarity"]
+    }
+  ]
+}

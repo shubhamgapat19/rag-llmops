@@ -1,0 +1,73 @@
+[project]
+name = "rag-llmops"
+version = "0.1.0"
+description = "Production RAG System with LLMOps - Model Routing, Caching, Guardrails, Observability"
+requires-python = ">=3.10"
+dependencies = [
+    # Web Framework
+    "fastapi>=0.111.0",
+    "uvicorn>=0.30.0",
+    "python-multipart>=0.0.9",
+
+    # LangChain
+    "langchain>=0.2.0",
+    "langchain-google-genai>=1.0.0",
+    "langchain-groq>=0.1.0",
+    "langchain-ollama>=0.1.0",
+    "langchain-community>=0.2.0",
+    "langchain-core>=0.2.0",
+
+    # Embeddings & Reranking (Local, Free)
+    "fastembed>=0.3.0",
+    "sentence-transformers>=3.0.0",
+
+    # Vector DB
+    "qdrant-client>=1.9.0",
+
+    # Databases
+    "asyncpg>=0.29.0",
+    "sqlalchemy[asyncio]>=2.0.0",
+    "alembic>=1.13.0",
+    "redis>=5.0.0",
+
+    # Document Processing
+    "pypdf>=4.0.0",
+    "python-docx>=1.1.0",
+
+    # Config & Validation
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.3.0",
+    "python-dotenv>=1.0.0",
+
+    # Observability
+    "structlog>=24.1.0",
+
+    # HTTP Client (Ollama)
+    "httpx>=0.27.0",
+
+    # Utilities
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "httpx>=0.27.0",
+    "ruff>=0.4.0",
+]
+eval = [
+    "ragas>=0.1.10",
+    "datasets>=2.19.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
